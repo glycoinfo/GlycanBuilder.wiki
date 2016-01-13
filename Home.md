@@ -1,3 +1,3 @@
 #Glycan Builder 
 
-[Manual]
+[[Manual]]
